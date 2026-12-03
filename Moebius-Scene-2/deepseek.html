@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -90,7 +90,7 @@
           75,
           window.innerWidth / window.innerHeight,
           0.01,
-          800
+          800,
         );
         camera.position.set(-8, 4, -20);
 
@@ -159,15 +159,15 @@
           {
             depthTexture: new THREE.DepthTexture(
               window.innerWidth,
-              window.innerHeight
+              window.innerHeight,
             ),
             depthBuffer: true,
-          }
+          },
         );
 
         normalRenderTarget = new THREE.WebGLRenderTarget(
           window.innerWidth,
-          window.innerHeight
+          window.innerHeight,
         );
       }
 
@@ -178,7 +178,7 @@
         moebiusMaterial = createMoebiusMaterial(
           depthRenderTarget.depthTexture,
           normalRenderTarget.texture,
-          camera
+          camera,
         );
       }
 
@@ -207,11 +207,11 @@
 
         // store base positions & normals (copy arrays)
         baseGroundPositions = new Float32Array(
-          groundGeometry.attributes.position.array.length
+          groundGeometry.attributes.position.array.length,
         );
         baseGroundPositions.set(groundGeometry.attributes.position.array);
         baseGroundNormals = new Float32Array(
-          groundGeometry.attributes.normal.array.length
+          groundGeometry.attributes.normal.array.length,
         );
         baseGroundNormals.set(groundGeometry.attributes.normal.array);
 
@@ -219,7 +219,7 @@
         const shadowGeometry = groundGeometry.clone();
         shadowReceiver = new THREE.Mesh(
           shadowGeometry,
-          new THREE.ShadowMaterial({ opacity: 0.5, transparent: true })
+          new THREE.ShadowMaterial({ opacity: 0.5, transparent: true }),
         );
         shadowReceiver.rotation.x = -Math.PI / 2;
         // place it exactly where ground is, no offset (we'll modify vertices)
@@ -255,7 +255,7 @@
         // Add DRACO loader support
         const dracoLoader = new THREE.DRACOLoader();
         dracoLoader.setDecoderPath(
-          "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/gltf/"
+          "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/gltf/",
         );
         loader.setDRACOLoader(dracoLoader);
 
@@ -291,7 +291,7 @@
             function (gltf) {
               console.log(
                 "Spaceship model loaded successfully from:",
-                currentUrl
+                currentUrl,
               );
 
               const model = gltf.scene;
@@ -337,7 +337,7 @@
               console.error("Error loading model from", currentUrl, ":", error);
               currentUrlIndex++;
               tryLoadModel(); // Try next URL
-            }
+            },
           );
         }
 
@@ -525,7 +525,7 @@
                 obj.material.uniforms.lightPosition.value = new THREE.Vector3(
                   -50,
                   50,
-                  15
+                  15,
                 );
               }
             } else {
@@ -534,7 +534,7 @@
                 obj.material.uniforms.lightPosition.value = new THREE.Vector3(
                   -50,
                   50,
-                  15
+                  15,
                 );
               }
             }
@@ -578,7 +578,7 @@
           ) {
             moebiusMaterial.uniforms.resolution.value.set(
               window.innerWidth * Math.min(window.devicePixelRatio, 2),
-              window.innerHeight * Math.min(window.devicePixelRatio, 2)
+              window.innerHeight * Math.min(window.devicePixelRatio, 2),
             );
           }
         }
@@ -1149,7 +1149,7 @@
             resolution: {
               value: new THREE.Vector2(
                 window.innerWidth * Math.min(window.devicePixelRatio, 2),
-                window.innerHeight * Math.min(window.devicePixelRatio, 2)
+                window.innerHeight * Math.min(window.devicePixelRatio, 2),
               ),
             },
             shadowType: { value: 3.0 },
@@ -1215,24 +1215,24 @@
             lerp(
               grad(perm[AB], x, y - 1, z),
               grad(perm[BB], x - 1, y - 1, z),
-              u
+              u,
             ),
-            v
+            v,
           ),
           lerp(
             lerp(
               grad(perm[AA + 1], x, y, z - 1),
               grad(perm[BA + 1], x - 1, y, z - 1),
-              u
+              u,
             ),
             lerp(
               grad(perm[AB + 1], x, y - 1, z - 1),
               grad(perm[BB + 1], x - 1, y - 1, z - 1),
-              u
+              u,
             ),
-            v
+            v,
           ),
-          w
+          w,
         );
         return res;
       }

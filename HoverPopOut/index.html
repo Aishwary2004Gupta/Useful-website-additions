@@ -1,209 +1,296 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="no-js">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hover Pop Out Text</title>
-    <meta name="description" content="Demo of a segmented tooltip animation with different effects." />
-    <meta name="keywords" content="gooey, pixel, tooltip, animation, gsap, javascript" />
+    <meta
+      name="description"
+      content="Demo of a segmented tooltip animation with different effects."
+    />
+    <meta
+      name="keywords"
+      content="gooey, pixel, tooltip, animation, gsap, javascript"
+    />
     <meta name="author" content="Codrops" />
-    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="shortcut icon" href="favicon.ico" />
     <link rel="stylesheet" href="https://use.typekit.net/sma8eef.css" />
     <link rel="stylesheet" type="text/css" href="css/tooltip.css" />
     <link rel="stylesheet" type="text/css" href="css/base.css" />
-    <script>document.documentElement.className = "js";</script>
+    <script>
+      document.documentElement.className = "js";
+    </script>
     <script src="//tympanus.net/codrops/adpacks/analytics.js"></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <main>
-        <div class="frame ui">
-            <!-- <h1 class="frame__title"><b>Segmented Tooltip Animation</b></h1> -->
-            <a class="frame__back"
-                href="https://github.com/Aishwary2004Gupta/Useful-website-additions/tree/main/HoverPopOut"
-                target="_blank">GitHub</a>
-            <a class="frame__prev"
-                href="https://tympanus.net/codrops/2023/11/08/dynamic-tooltip-reveal-animations/">Original Tooltip on
-                Codrops</a>
+      <div class="frame ui">
+        <!-- <h1 class="frame__title"><b>Segmented Tooltip Animation</b></h1> -->
+        <a
+          class="frame__back"
+          href="https://github.com/Aishwary2004Gupta/Useful-website-additions/tree/main/HoverPopOut"
+          target="_blank"
+          >GitHub</a
+        >
+        <a
+          class="frame__prev"
+          href="https://tympanus.net/codrops/2023/11/08/dynamic-tooltip-reveal-animations/"
+          >Original Tooltip on Codrops</a
+        >
+      </div>
+      <div class="content ui">
+        <div class="content__inner">
+          <p>
+            <span class="trigger" data-tooltip="tooltip-1" data-effect="effect1"
+              >Effect 1</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-2" data-effect="effect2"
+              >Effect 2</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-3" data-effect="effect3"
+              >Effect 3</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-4" data-effect="effect4"
+              >Effect 4</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-5" data-effect="effect5"
+              >Effect 5</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-6" data-effect="effect6"
+              >Effect 6</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-7" data-effect="effect7"
+              >Effect 7</span
+            >
+          </p>
+          <p>
+            <span class="trigger" data-tooltip="tooltip-8" data-effect="effect8"
+              >Effect 8</span
+            >
+          </p>
         </div>
-        <div class="content ui">
-            <div class="content__inner">
-                <p><span class="trigger" data-tooltip="tooltip-1" data-effect="effect1">Effect 1</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-2" data-effect="effect2">Effect 2</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-3" data-effect="effect3">Effect 3</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-4" data-effect="effect4">Effect 4</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-5" data-effect="effect5">Effect 5</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-6" data-effect="effect6">Effect 6</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-7" data-effect="effect7">Effect 7</span></p>
-                <p><span class="trigger" data-tooltip="tooltip-8" data-effect="effect8">Effect 8</span></p>
-            </div>
+      </div>
+      <div class="meta meta--1 ui ui--small glitch--2">
+        <div class="analyzing-text">
+          <p class="span typing-effect">Analyzing system...</p>
         </div>
-        <div class="meta meta--1 ui ui--small glitch--2">
-            <div class="analyzing-text">
-                <p class="span typing-effect">Analyzing system...</p>
-            </div>
-            <div class="matrix-container">
-                <div class="matrix-rain">
-                    <span class="symbol">ア</span>
-                    <span class="symbol">キ</span>
-                    <span class="symbol">サ</span>
-                    <span class="symbol">ネ</span>
-                    <span class="symbol">ハ</span>
-                    <span class="symbol">ミ</span>
-                    <span class="symbol">ロ</span>
-                    <span class="symbol">ワ</span>
-                    <span class="symbol">の</span>
-                    <span class="symbol">り</span>
-                    <span class="symbol">む</span>
-                    <span class="symbol">1</span>
-                    <span class="symbol">0</span>
-                    <span class="symbol">∆</span>
-                    <span class="symbol">◊</span>
-                    <span class="symbol">X</span>
-                    <span class="symbol">†</span>
-                    <span class="symbol">§</span>
-                    <span class="symbol">¥</span>
-                    <span class="symbol">⚡</span>
-                </div>
-            </div>
+        <div class="matrix-container">
+          <div class="matrix-rain">
+            <span class="symbol">ア</span>
+            <span class="symbol">キ</span>
+            <span class="symbol">サ</span>
+            <span class="symbol">ネ</span>
+            <span class="symbol">ハ</span>
+            <span class="symbol">ミ</span>
+            <span class="symbol">ロ</span>
+            <span class="symbol">ワ</span>
+            <span class="symbol">の</span>
+            <span class="symbol">り</span>
+            <span class="symbol">む</span>
+            <span class="symbol">1</span>
+            <span class="symbol">0</span>
+            <span class="symbol">∆</span>
+            <span class="symbol">◊</span>
+            <span class="symbol">X</span>
+            <span class="symbol">†</span>
+            <span class="symbol">§</span>
+            <span class="symbol">¥</span>
+            <span class="symbol">⚡</span>
+          </div>
         </div>
-        <div class="meta meta--2 ui ui--small">
-            <div id="robot">
-                <div class="speech-bubble">Hello!👋🏻</div>
-                <div class="head"></div>
-                <div class="arm l">
-                    <div>
-                        <div></div>
-                    </div>
-                </div>
-                <div class="leg l">
-                    <div>
-                        <div></div>
-                    </div>
-                </div>
-                <div class="leg r">
-                    <div>
-                        <div></div>
-                    </div>
-                </div>
-                <div class="arm r">
-                    <div>
-                        <div></div>
-                    </div>
-                </div>
+      </div>
+      <div class="meta meta--2 ui ui--small">
+        <div id="robot">
+          <div class="speech-bubble">Hello!👋🏻</div>
+          <div class="head"></div>
+          <div class="arm l">
+            <div>
+              <div></div>
             </div>
-            <div class="shadow"></div>
+          </div>
+          <div class="leg l">
+            <div>
+              <div></div>
+            </div>
+          </div>
+          <div class="leg r">
+            <div>
+              <div></div>
+            </div>
+          </div>
+          <div class="arm r">
+            <div>
+              <div></div>
+            </div>
+          </div>
         </div>
-        <div class="meta meta--3 ui">
-            <div class="scene">
-                <div class="wrapper">
-                    <div class="globe">
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
+        <div class="shadow"></div>
+      </div>
+      <div class="meta meta--3 ui">
+        <div class="scene">
+          <div class="wrapper">
+            <div class="globe">
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
 
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                        <span class="ring"></span>
-                    </div>
-                </div>
+              <span class="ring"></span>
+              <span class="ring"></span>
+              <span class="ring"></span>
             </div>
+          </div>
         </div>
-        <div class="meta meta--4 ui">
-            <h2>Segmented Tooltip Animation</h2>
-            <p>Version <i>AishRocks</i></p>
-        </div>
+      </div>
+      <div class="meta meta--4 ui">
+        <h2>Segmented Tooltip Animation</h2>
+        <p>Version <i>AishRocks</i></p>
+      </div>
     </main>
     <div id="tooltip-1" class="tooltip" data-rows="12" data-cols="10">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">Sync 2085</h3>
-            <p class="tooltip__content-desc">Current standard protocol for synchronizing human consciousness with the
-                EtherSphere's virtual reality network. Ensures seamless real-time experience and interaction across all
-                virtual platforms</p>
-        </div>
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">Sync 2085</h3>
+        <p class="tooltip__content-desc">
+          Current standard protocol for synchronizing human consciousness with
+          the EtherSphere's virtual reality network. Ensures seamless real-time
+          experience and interaction across all virtual platforms
+        </p>
+      </div>
     </div>
-    <div id="tooltip-2" class="tooltip tooltip--style-alt" data-rows="9" data-cols="3">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">LinkLaces</h3>
-            <p class="tooltip__content-desc">Advanced bi-directional conduits that connect individuals within the
-                EtherSphere, allowing for the exchange of thoughts, emotions, and sensory experiences</p>
-        </div>
+    <div
+      id="tooltip-2"
+      class="tooltip tooltip--style-alt"
+      data-rows="9"
+      data-cols="3"
+    >
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">LinkLaces</h3>
+        <p class="tooltip__content-desc">
+          Advanced bi-directional conduits that connect individuals within the
+          EtherSphere, allowing for the exchange of thoughts, emotions, and
+          sensory experiences
+        </p>
+      </div>
     </div>
     <div id="tooltip-3" class="tooltip" data-rows="8" data-cols="6">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">Gaia-Prime</h3>
-            <p class="tooltip__content-desc">The original, unaltered state of Earth's ecosystem, now preserved only in
-                high-fidelity preservation zones or as detailed virtual reality simulations. Access to Gaia-Prime areas
-                or archives is typically restricted due to their cultural and historical significance</p>
-        </div>
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">Gaia-Prime</h3>
+        <p class="tooltip__content-desc">
+          The original, unaltered state of Earth's ecosystem, now preserved only
+          in high-fidelity preservation zones or as detailed virtual reality
+          simulations. Access to Gaia-Prime areas or archives is typically
+          restricted due to their cultural and historical significance
+        </p>
+      </div>
     </div>
-    <div id="tooltip-4" class="tooltip tooltip--style-alt" data-rows="1" data-cols="14">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">OpenField</h3>
-            <p class="tooltip__content-desc">Sophisticated virtual reality initiative designed to simulate vast, open
-                natural landscapes. It is an attempt to recreate the experience of exploring the wilderness for those
-                living in a world where such environments no longer exist in reality</p>
-        </div>
+    <div
+      id="tooltip-4"
+      class="tooltip tooltip--style-alt"
+      data-rows="1"
+      data-cols="14"
+    >
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">OpenField</h3>
+        <p class="tooltip__content-desc">
+          Sophisticated virtual reality initiative designed to simulate vast,
+          open natural landscapes. It is an attempt to recreate the experience
+          of exploring the wilderness for those living in a world where such
+          environments no longer exist in reality
+        </p>
+      </div>
     </div>
     <div id="tooltip-5" class="tooltip" data-rows="8" data-cols="12">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">SomaTones</h3>
-            <p class="tooltip__content-desc">A series of engineered auditory frequencies utilized by authorities to
-                maintain social harmony. These tones are disseminated throughout public and private spaces to promote a
-                state of passive contentment, discouraging dissent and critical questioning among the populace</p>
-        </div>
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">SomaTones</h3>
+        <p class="tooltip__content-desc">
+          A series of engineered auditory frequencies utilized by authorities to
+          maintain social harmony. These tones are disseminated throughout
+          public and private spaces to promote a state of passive contentment,
+          discouraging dissent and critical questioning among the populace
+        </p>
+      </div>
     </div>
     <div id="tooltip-6" class="tooltip" data-rows="5" data-cols="3">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">Defragmenters</h3>
-            <p class="tooltip__content-desc">Colloquial term for individuals or groups who work to maintain the
-                integrity of human memory and history in the digital realm. They specialize in restoring corrupted data
-                archives, salvaging the fragmented historical records, and combatting the loss of digital cultural
-                heritage</p>
-        </div>
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">Defragmenters</h3>
+        <p class="tooltip__content-desc">
+          Colloquial term for individuals or groups who work to maintain the
+          integrity of human memory and history in the digital realm. They
+          specialize in restoring corrupted data archives, salvaging the
+          fragmented historical records, and combatting the loss of digital
+          cultural heritage
+        </p>
+      </div>
     </div>
-    <div id="tooltip-7" class="tooltip tooltip--style-alt" data-rows="7" data-cols="9">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">NeuroPulse</h3>
-            <p class="tooltip__content-desc">Advanced neural interface system that synchronizes brainwave patterns with
-                digital frequencies, enabling seamless mind-to-machine interactions and enhanced cognitive processing.
-            </p>
-        </div>
+    <div
+      id="tooltip-7"
+      class="tooltip tooltip--style-alt"
+      data-rows="7"
+      data-cols="9"
+    >
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">NeuroPulse</h3>
+        <p class="tooltip__content-desc">
+          Advanced neural interface system that synchronizes brainwave patterns
+          with digital frequencies, enabling seamless mind-to-machine
+          interactions and enhanced cognitive processing.
+        </p>
+      </div>
     </div>
     <div id="tooltip-8" class="tooltip" data-rows="6" data-cols="8">
-        <div class="tooltip__bg"></div>
-        <div class="tooltip__content">
-            <h3 class="tooltip__content-title">QuantumLink</h3>
-            <p class="tooltip__content-desc">Revolutionary quantum communication protocol that enables instant data
-                transfer across unlimited distances, utilizing entangled particles for secure and instantaneous
-                information exchange.</p>
-        </div>
+      <div class="tooltip__bg"></div>
+      <div class="tooltip__content">
+        <h3 class="tooltip__content-title">QuantumLink</h3>
+        <p class="tooltip__content-desc">
+          Revolutionary quantum communication protocol that enables instant data
+          transfer across unlimited distances, utilizing entangled particles for
+          secure and instantaneous information exchange.
+        </p>
+      </div>
     </div>
     <svg xmlns="http://www.w3.org/2000/svg" version="1.1">
-        <defs>
-            <filter id="gooey">
-                <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="10.2" />
-                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -7"
-                    result="goo" />
-                <feComposite in="SourceGraphic" in2="goo" operator="atop" />
-            </filter>
-        </defs>
+      <defs>
+        <filter id="gooey">
+          <feGaussianBlur
+            in="SourceGraphic"
+            result="blur"
+            stdDeviation="10.2"
+          />
+          <feColorMatrix
+            in="blur"
+            mode="matrix"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -7"
+            result="goo"
+          />
+          <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+      </defs>
     </svg>
     <script src="https://tympanus.net/codrops/adpacks/cda_sponsor.js"></script>
     <script src="js/gsap.min.js"></script>
     <script type="module" src="js/index.js"></script>
-</body>
-
+  </body>
 </html>

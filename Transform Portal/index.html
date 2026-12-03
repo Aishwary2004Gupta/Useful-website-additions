@@ -256,7 +256,10 @@
             for (let step = 0; step <= 36; step++) {
               const t = step / 36;
               const angle = start + length * t;
-              const radius = 3 + Math.sin(t * 18 + phase) * 0.055 + (Math.random() - 0.5) * 0.035;
+              const radius =
+                3 +
+                Math.sin(t * 18 + phase) * 0.055 +
+                (Math.random() - 0.5) * 0.035;
               points.push(
                 new THREE.Vector3(
                   Math.cos(angle) * radius,
@@ -377,7 +380,7 @@
             magFilter: THREE.LinearFilter,
             format: THREE.RGBAFormat,
           };
- 
+
           this.renderTarget1 = new THREE.WebGLRenderTarget(
             window.innerWidth * window.devicePixelRatio,
             window.innerHeight * window.devicePixelRatio,

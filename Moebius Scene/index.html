@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -524,7 +524,7 @@
               vec3 displacedBitangent = displacedNeighbour2 - displacedPosition;
             
               vec3 displacedNormal = normalize(cross(displacedTangent, displacedBitangent));
-              vNormal = displacedNormal;`
+              vNormal = displacedNormal;`,
             );
           };
 
@@ -532,7 +532,7 @@
             Object.defineProperty(this, name, {
               get: () => this.uniforms[name].value,
               set: (v) => (this.uniforms[name].value = v),
-            })
+            }),
           );
         }
       }
@@ -603,7 +603,7 @@
 
           this.material.uniforms.resolution.value.set(
             window.innerWidth * Math.min(window.devicePixelRatio, 2),
-            window.innerHeight * Math.min(window.devicePixelRatio, 2)
+            window.innerHeight * Math.min(window.devicePixelRatio, 2),
           );
 
           if (this.renderToScreen) {
@@ -638,7 +638,7 @@
         50,
         window.innerWidth / window.innerHeight,
         0.01,
-        800
+        800,
       );
       camera.position.set(-25, 4, -20);
 
@@ -671,7 +671,7 @@
       // Decorative planets / spheres
       const sphere1 = new THREE.Mesh(
         new THREE.SphereGeometry(2, 32, 32),
-        new THREE.MeshStandardMaterial({ color: "darkorange" })
+        new THREE.MeshStandardMaterial({ color: "darkorange" }),
       );
       sphere1.position.set(80, 30, 140);
       sphere1.scale.setScalar(10);
@@ -679,7 +679,7 @@
 
       const sphere2 = new THREE.Mesh(
         new THREE.SphereGeometry(2, 32, 32),
-        new THREE.MeshStandardMaterial({ color: "cyan" })
+        new THREE.MeshStandardMaterial({ color: "cyan" }),
       );
       sphere2.position.set(50, 35, 120);
       sphere2.scale.setScalar(3);
@@ -688,7 +688,7 @@
       // Saturn planet
       const saturn = new THREE.Mesh(
         new THREE.SphereGeometry(3, 48, 48),
-        new THREE.MeshStandardMaterial({ color: "#d6c088" })
+        new THREE.MeshStandardMaterial({ color: "#d6c088" }),
       );
       saturn.position.set(20, 25, 100);
       scene.add(saturn);
@@ -711,7 +711,7 @@
       groundMaterial.color = new THREE.Color("#ff8e7a"); // slightly brighter
       const ground = new THREE.Mesh(
         new THREE.PlaneGeometry(300, 300, 100, 100),
-        groundMaterial
+        groundMaterial,
       );
       ground.name = "ground";
       ground.rotation.x = -Math.PI / 2;
@@ -767,22 +767,22 @@
           animate();
         },
         undefined,
-        (err) => console.error("Error loading spaceship", err)
+        (err) => console.error("Error loading spaceship", err),
       );
 
       // Render targets
       const depthTexture = new THREE.DepthTexture(
         window.innerWidth,
-        window.innerHeight
+        window.innerHeight,
       );
       const depthRenderTarget = new THREE.WebGLRenderTarget(
         window.innerWidth,
         window.innerHeight,
-        { depthTexture: depthTexture, depthBuffer: true }
+        { depthTexture: depthTexture, depthBuffer: true },
       );
       const normalRenderTarget = new THREE.WebGLRenderTarget(
         window.innerWidth,
-        window.innerHeight
+        window.innerHeight,
       );
 
       // Composer + passes
@@ -857,7 +857,7 @@
           spaceshipVelocity = THREE.MathUtils.clamp(
             spaceshipVelocity,
             -maxSpeed,
-            maxSpeed
+            maxSpeed,
           );
 
           if (keys.ArrowLeft) {
@@ -896,14 +896,14 @@
             if (obj.name === "ground") {
               GroundNormalMaterial.uniforms.uTime.value = elapsedTime;
               GroundNormalMaterial.uniforms.lightPosition.value.copy(
-                lightPosition
+                lightPosition,
               );
               obj.material = GroundNormalMaterial;
             } else if (isSpaceshipMesh) {
               obj.material = spaceshipNormalMaterial; // stylized normals
             } else {
               CustomNormalMaterial.uniforms.lightPosition.value.copy(
-                lightPosition
+                lightPosition,
               );
               obj.material = CustomNormalMaterial;
             }

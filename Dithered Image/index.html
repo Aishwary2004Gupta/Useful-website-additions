@@ -198,7 +198,9 @@
         height: 18px;
         border-radius: 50%;
         background: var(--text);
-        transition: transform 0.2s ease, background 0.2s ease;
+        transition:
+          transform 0.2s ease,
+          background 0.2s ease;
         transform: translateX(0);
       }
 
@@ -382,7 +384,11 @@
           Color
         </button>
 
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+        >
           <span class="theme-toggle-thumb"></span>
         </button>
       </div>
@@ -996,7 +1002,8 @@
       }
 
       themeToggle.addEventListener("click", () => {
-        const nextTheme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        const nextTheme =
+          root.getAttribute("data-theme") === "dark" ? "light" : "dark";
         applyTheme(nextTheme);
       });
 

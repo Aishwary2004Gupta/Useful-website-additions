@@ -48,7 +48,7 @@ scene.add(new THREE.HemisphereLight(0xaab8ff,0x202040,1.1));
 const sun=new THREE.DirectionalLight(0xffffff,.8);sun.position.set(4,8,6);scene.add(sun);
 const plight=new THREE.PointLight(0xffe070,1.2,5);scene.add(plight);
 addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();});
-{const p=[];for(let i=0;i<900;i++){const v=new V3().randomDirection().multiplyScalar(30+Math.random()*60);p.push(v.x,v.y,v.z);}
+{const p=[];for(let i=0;i<900;i++){const v=new V3(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize().multiplyScalar(30+Math.random()*60);p.push(v.x,v.y,v.z);}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0x8899ff,size:.25})));}
 
 /* ---------- maze from the model ---------- */
